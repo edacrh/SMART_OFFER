@@ -1,0 +1,31 @@
+﻿# Smart Offer Application Settings
+
+app:
+  name: "Smart Offer"
+  version: "1.0.0-MVP"
+  language: "tr"
+
+paths:
+  default_database: "Database/Odev.xlsx"
+  output_folder: "outputs"
+  log_folder: "logs"
+
+analysis:
+  top_n_recommendations: 3
+  min_score_to_show: 10        # Products scoring below this are hidden
+  kriter_threshold_club: 4     # >= this value = Privileges Club member
+  suspicious_ratings:
+    - "27"
+    - "22"
+    - "0"
+    - "99"
+
+ui:
+  window_width: 1280
+  window_height: 800
+  sidebar_width: 230
+  theme: "Light"
+  primary_color: "#003366"
+  accent_color:  "#E6007E"
+  bg_color:      "#F4F4F7"
+

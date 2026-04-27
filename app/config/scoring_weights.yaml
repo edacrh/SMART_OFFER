@@ -1,0 +1,33 @@
+﻿# Smart Offer Scoring Weights Configuration
+# Adjust these values to change product priority. Range: 0–100.
+# Higher value = stronger base priority before rule boosts are applied.
+# Changes here take effect on the next analysis run (no code change needed).
+
+product_weights:
+  POS:               100
+  MAAS:               95
+  KK_HARCAMA:         85
+  PAKET:              75
+  OFO:                70
+  E_DEFTER:           70
+  KANALDAN_KREDI:     65
+  SGK:                60
+  VADELI:             55
+  DB_CEK:             40
+  FB_CEK:             40
+  DIS_TICARET_AKTIF:  35
+
+risk_penalties:
+  risk_alert_penalty:     30   # Applied when rating number >= 6
+  credit_restrict_penalty: 10  # Applied when rating number > 4 but < 6
+
+data_quality_penalties:
+  poor: 15
+  fair:  5
+  good:  0
+
+confidence_thresholds:
+  high:           70
+  medium:         45
+  low:            20
+
